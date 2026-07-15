@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Michael C. Evangelista | Professional Portfolio</title>
+    <meta name="description" content="Professional portfolio of John Michael C. Evangelista - Tech Savvy, Hardworking, and Dedicated Professional.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animated Blobs -->
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#hero" class="logo">
+                <span class="logo-accent">JM</span>.dev
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#profile" class="nav-link">Profile</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#works" class="nav-link">Works</a>
+                <a href="#certificates" class="nav-link">Certificates</a>
+            </nav>
+            <button class="mobile-toggle" aria-label="Toggle navigation" id="mobile-toggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="container hero-container">
+                <div class="hero-text reveal">
+                    <span class="badge">Welcome to my Portfolio</span>
+                    <h1>John Michael C. Evangelista</h1>
+                    <p class="title-sub">Tech Savvy • Hardworking • Dedicated</p>
+                    
+                    <div class="objective-box">
+                        <h3>Career Objective</h3>
+                        <p>To do all my hard work pertaining to my job and to work collaboratively with others in order to enhance my skills as an individual.</p>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#profile" class="btn btn-primary">
+                            <span>Get to Know Me</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="mailto:evangelista.johnmichael@dnsc.edu.ph" class="btn btn-secondary">
+                            <i data-lucide="mail"></i>
+                            <span>Contact Me</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-container reveal">
+                    <div class="profile-image-frame">
+                        <img src="./Formal Picture.png" alt="John Michael C. Evangelista" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile Section -->
+        <section id="profile" class="section profile-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">About Me</span>
+                    <h2>Personal Profile</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="profile-grid">
+                    <div class="profile-card reveal">
+                        <div class="card-icon">
+                            <i data-lucide="user"></i>
+                        </div>
+                        <h3>Personal Details</h3>
+                        <ul class="details-list">
+                            <li>
+                                <span class="label">Age:</span>
+                                <span class="value">21</span>
+                            </li>
+                            <li>
+                                <span class="label">Date of Birth:</span>
+                                <span class="value">May 11, 2005</span>
+                            </li>
+                            <li>
+                                <span class="label">Place of Birth:</span>
+                                <span class="value">Biñan, Laguna Hospitals</span>
+                            </li>
+                            <li>
+                                <span class="label">Nationality:</span>
+                                <span class="value">Filipino</span>
+                            </li>
+                            <li>
+                                <span class="label">Civil Status:</span>
+                                <span class="value">Single</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="profile-card reveal">
+                        <div class="card-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <h3>Contact Info</h3>
+                        <ul class="details-list">
+                            <li>
+                                <span class="label"><i data-lucide="map-pin"></i> Address:</span>
+                                <span class="value">Purok 5 Mampising, Tagnanan, Mabini, Davao de Oro</span>
+                            </li>
+                            <li>
+                                <span class="label"><i data-lucide="phone"></i> Phone:</span>
+                                <span class="value">09498500786</span>
+                            </li>
+                            <li>
+                                <span class="label"><i data-lucide="mail"></i> Email:</span>
+                                <span class="value">evangelista.johnmichael@dnsc.edu.ph</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Capabilities</span>
+                    <h2>Skills & Qualifications</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="skills-grid reveal">
+                    <div class="skill-card">
+                        <div class="skill-icon"><i data-lucide="cpu"></i></div>
+                        <h3>Tech Savvy</h3>
+                        <p>Quick to grasp and adapt to modern technology, software tools, and digital platforms.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i data-lucide="clock"></i></div>
+                        <h3>Time Management</h3>
+                        <p>Proven ability to prioritize tasks, meet tight deadlines, and organize schedules efficiently.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i data-lucide="keyboard"></i></div>
+                        <h3>Encoding</h3>
+                        <p>Fast and accurate data entry skills with high attention to detail and record organization.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i data-lucide="award"></i></div>
+                        <h3>Dedicated & Hardworking</h3>
+                        <p>Known for taking responsibility, working collaboratively, and demonstrating outstanding work ethic.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Professional History</span>
+                    <h2>Work Experience</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="experience-timeline reveal">
+                    <div class="experience-card">
+                        <div class="experience-meta">
+                            <span class="duration">June 2024 – September 2024</span>
+                            <span class="company">DNSC Campus</span>
+                        </div>
+                        <div class="experience-info">
+                            <div class="role-badge">Supply Office</div>
+                            <h3>Cash For Work Assistant</h3>
+                            <p class="exp-desc">Supported the DNSC Campus Supply Office operations by managing essential administrative, digital, and customer service tasks.</p>
+                            
+                            <h4>Duties & Responsibilities:</h4>
+                            <ul class="responsibilities-list">
+                                <li>
+                                    <i data-lucide="check-circle-2"></i>
+                                    <span>Responsible for maintaining physical and digital filing systems, and organizing office records.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2"></i>
+                                    <span>Responsible for encoding the client’s information.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2"></i>
+                                    <span>Responsible for drafting, proofreading, and editing office documents such as memos, reports, and presentations.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2"></i>
+                                    <span>Responsible for tracking deadlines of payments and ensuring the timely completion and submission of documents and other office tasks.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2"></i>
+                                    <span>Greeting customers and helping them with the questions they may have.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Academic Journey</span>
+                    <h2>Education</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="timeline reveal">
+                    <!-- College -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="school-year">S.Y. 2023 - Ongoing</span>
+                            <h3>Davao Del Norte State College</h3>
+                            <span class="degree">College Student</span>
+                            <p class="school-address"><i data-lucide="map-pin"></i> 8M7C+C4P, Panabo, Davao del Norte</p>
+                        </div>
+                    </div>
+
+                    <!-- Senior High -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="school-year">S.Y. 2021 – 2023</span>
+                            <h3>Pindasan National High School</h3>
+                            <span class="degree">Senior High School</span>
+                            <p class="school-address"><i data-lucide="map-pin"></i> Purok Acacia, Pindasan, Mabini, Davao de Oro, 8807</p>
+                        </div>
+                    </div>
+
+                    <!-- Junior High -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="school-year">S.Y. 2017 – 2021</span>
+                            <h3>Pindasan National High School</h3>
+                            <span class="degree">Junior High School</span>
+                            <p class="school-address"><i data-lucide="map-pin"></i> Purok Acacia, Pindasan, Mabini, Davao de Oro, 8807</p>
+                        </div>
+                    </div>
+
+                    <!-- Elementary -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="school-year">S.Y. 2010 – 2017</span>
+                            <h3>Kabuhi Elementary School</h3>
+                            <span class="degree">Elementary Education</span>
+                            <p class="school-address"><i data-lucide="map-pin"></i> Purok 7, Kabuhi, Mahayag, Zamboanga del Sur</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works Section -->
+        <section id="works" class="section works-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Showcase</span>
+                    <h2>Featured Works</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="works-grid reveal">
+                    <!-- Project 1 -->
+                    <article class="work-card">
+                        <div class="work-img-container">
+                            <img src="./JewelEase.png" alt="JewelEase Web Application">
+                            <div class="work-overlay">
+                                <span class="work-category">Development / UI Design</span>
+                            </div>
+                        </div>
+                        <div class="work-body">
+                            <h3>JewelEase</h3>
+                            <p>JewelEase is an elegant and user-centric platform designed to streamline jewelry cataloging and customized ordering. It features a polished interface matching premium aesthetics for jewelry enthusiasts and retailers alike.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="work-card">
+                        <div class="work-img-container">
+                            <img src="./Reasearch Poster.png" alt="Research Poster">
+                            <div class="work-overlay">
+                                <span class="work-category">Research / Graphic Presentation</span>
+                            </div>
+                        </div>
+                        <div class="work-body">
+                            <h3>Research Poster</h3>
+                            <p>A comprehensive and professionally styled research poster presenting scholarly study outcomes. Structured dynamically to highlight data, analysis, and conclusions for clear peer presentation and visual impact.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="section certificates-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Credentials</span>
+                    <h2>Certificates</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="certs-grid reveal">
+                    <div class="cert-card">
+                        <div class="cert-img-container">
+                            <img src="./lizzy cert 1.JPG" alt="Lizzy Certificate 1" class="cert-img">
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-img-container">
+                            <img src="./lizzy cert 2.JPG" alt="Lizzy Certificate 2" class="cert-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h2>John Michael C. Evangelista</h2>
+                <p>Tech Savvy & Hardworking Professional</p>
+            </div>
+            <div class="footer-contacts">
+                <a href="tel:09498500786" class="contact-link"><i data-lucide="phone"></i> 0949-850-0786</a>
+                <a href="mailto:evangelista.johnmichael@dnsc.edu.ph" class="contact-link"><i data-lucide="mail"></i> evangelista.johnmichael@dnsc.edu.ph</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 John Michael C. Evangelista. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
